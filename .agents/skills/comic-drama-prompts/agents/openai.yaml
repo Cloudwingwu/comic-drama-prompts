@@ -1,0 +1,4 @@
+interface:
+  display_name: "漫剧提示词工作流"
+  short_description: "将小说或剧本转成漫剧资产，以及 Seedance 2.0 或 MiniMax H3 视频提示词"
+  default_prompt: "用 $comic-drama-prompts 把我提供的故事做成一套可复制的漫剧提示词。"
